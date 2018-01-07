@@ -11,7 +11,7 @@ This file conrains two array: `nodes` and `edges`.
 ## Node
 A node must have fallowing attributes:
 * `name` name of a node
-* `id` identifier of a node (must be unique inside nodes) __
+* `id` identifier of a node (must be unique inside nodes) <br/>
 Here are the optional attributes:
 * `color` color of a node
 * `in` input port set of a node
