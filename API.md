@@ -8,8 +8,12 @@ Welcome to the API documentation
 # Input
 As input is a *.json file used. 
 This file conrains two array: `nodes` and `edges`.
-### attr
+## Tooltip
 Every object can have an attribute `attr` to show information in a tooltip as key-value pair.
+### Link
+Use a key `link` and an object containing 2 attributes `url` and `text` as key.
+* `url` points to your target
+* `text` is the link-text shown in the tooltip
 
 ## Nodes
 A node must have fallowing attributes:
@@ -44,6 +48,7 @@ A port-port edge must have fallowing attributes:
 
 ## Example
 ```
+example.json
 {
   "nodes": [
     {
