@@ -8,17 +8,15 @@ Welcome to the API documentation
 # Input
 As input is a *.json file used. 
 This file conrains two array: `nodes` and `edges`.
-## attr
+### attr
 Every object can have an attribute `attr` to show information in a tooltip as key-value pair.
 
 ## Nodes
 A node must have fallowing attributes:
-
 * `name` name of a node
 * `id` identifier of a node (must be unique inside nodes)
 
 Here are the optional attributes:
-
 * `color` color of a node
 * `in` input port set of a node
 * `out` output port set of a node
@@ -27,4 +25,19 @@ Here are the optional attributes:
 Use ports as input or output of a node.
 Use id of a port as key in a set and an object as value.
 
+### Groups
+Groups are nodes with an attribute `children` containing all child-nodes as an array.
+Using groups means using a compound graph.
 
+## Edges
+An edge is a node-node edge and must have fallowing attributes:
+* `id` identifier of this edge (must be unique inside edges)
+* `from` id of the start node
+* `to` id of the end node
+
+### Multiedges
+An edge can have an attribute `ports` this is used for port-port edges instead of node-node edges.
+There can be multiple port-port edges in single node-node edge.
+A port-port edge must have fallowing attributes:
+* `out` output port id of the node specified in `edge.from`
+* `in` input port id of the node specified in `edge.to`
