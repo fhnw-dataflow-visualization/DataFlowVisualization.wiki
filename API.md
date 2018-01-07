@@ -35,9 +35,13 @@ An edge is a node-node edge and must have fallowing attributes:
 * `from` id of the start node
 * `to` id of the end node
 
-### Multiedges
+### Multi edges
 An edge can have an attribute `ports` this is used for port-port edges instead of node-node edges.
 There can be multiple port-port edges in single node-node edge.
 A port-port edge must have fallowing attributes:
 * `out` output port id of the node specified in `edge.from`
 * `in` input port id of the node specified in `edge.to`
+
+# Config
+
+# Graph
