@@ -264,3 +264,9 @@ if node is not defined a default node config will be used:
 ```
 
 # Graph
+## Methods:
+| function | return | description |
+| ------------- |:-------------:| --------------------------------:|
+| getNode(id) | node | Returns the node with defined id |
+| hasNode(id) | boolean | Returns true if the graph contains a node with defined id |
+| countNodes() | number | Returns the number of all stored nodes |
