@@ -41,7 +41,7 @@ A port-port edge must have fallowing attributes:
 * `out` output port id of the node specified in `edge.from`
 * `in` input port id of the node specified in `edge.to`
 
-##compound
+## Compound
 Used to group nodes. Every element contains 2 attributes
 * `group` node id of the group (except root element)
 * `nodes` array of all nodes in this group
