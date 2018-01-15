@@ -207,6 +207,24 @@ example.json
 ```
 
 # Config
-
-
+The config object is optional to specify the graph. If no config object is defines a default config will be used:
+```
+{
+    zoom: [0.1, 2],
+    node: {
+        width: 125,
+        height: 40
+    }
+}
+```
+The config object can have fallowing atrributes:
+* `nodes`
+** `width`
+** `height`
+* `ports`
+** `width`
+** `height`
+* `map`
+** `width`
+** `height`
 # Graph
