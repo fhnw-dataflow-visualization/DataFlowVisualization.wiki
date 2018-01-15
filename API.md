@@ -230,5 +230,28 @@ The config object can have fallowing optional atrributes:
    * `width` width of minimap
    * `height` height of minimap
 
+## Zoom
+
+## Nodes
+
+## Example
+```
+{
+    zoom: [0.1, 1, 2],
+    log: true,
+    node: {
+        width: 125,
+        height: 40,
+    },
+    port: {
+        width: 10,
+        height: 7,
+    },
+    map: {
+        width: 200,
+        height: 200,
+    },
+}
+```
 
 # Graph
