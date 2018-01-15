@@ -195,19 +195,11 @@ example.json
     }
   ],
   "compound": {
-    "nodes": [
-      0,
-      5
-    ],
+    "nodes": [0, 5],
     "children": [
       {
         "group": 11,
-        "nodes": [
-          1,
-          2,
-          3,
-          4
-        ]
+        "nodes": [1, 2, 3, 4]
       }
     ]
   }
