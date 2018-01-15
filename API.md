@@ -54,17 +54,12 @@ example.json
 {
   "nodes": [
     {
-      "name": "START",
+      "name": "Start",
       "id": 0,
       "out": {
         "0": {
           "attr": {
-            "name": "Output 0"
-          }
-        },
-        "1": {
-          "attr": {
-            "name": "Output 1"
+            "name": "Output 0.0"
           }
         }
       },
@@ -78,20 +73,57 @@ example.json
       }
     },
     {
-      "name": "END",
+      "name": "map",
       "id": 1,
       "in": {
-        "0": {
-          "attr": {
-            "name": "Input 0"
-          }
-        },
-        "1": {
-          "attr": {
-            "name": "Input 1"
-          }
-        }
+        "0": {}
+      },
+      "out": {
+        "0": {},
+        "1": {}
       }
+    },
+    {
+      "name": "A",
+      "id": 2,
+      "in": {
+        "0": {}
+      },
+      "out": {
+        "0": {}
+      }
+    },
+    {
+      "name": "B",
+      "id": 3,
+      "in": {
+        "0": {}
+      },
+      "out": {
+        "0": {}
+      }
+    },
+    {
+      "name": "reduce",
+      "id": 4,
+      "in": {
+        "0": {},
+        "1": {}
+      },
+      "out": {
+        "0": {}
+      }
+    },
+    {
+      "name": "END",
+      "id": 5,
+      "in": {
+        "0": {}
+      }
+    },
+    {
+      "name": "group",
+      "id": 11
     }
   ],
   "edges": [
@@ -102,19 +134,83 @@ example.json
       "ports": [
         {
           "out": 0,
-          "in": 0,
-          "attr": {
-            "name": "0.0 - 1.0",
-            "data": "Path-to-data-file"
-          }
-        },
+          "in": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "from": 1,
+      "to": 2,
+      "ports": [
+        {
+          "out": 0,
+          "in": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "from": 1,
+      "to": 3,
+      "ports": [
         {
           "out": 1,
+          "in": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "from": 2,
+      "to": 4,
+      "ports": [
+        {
+          "out": 0,
+          "in": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "from": 3,
+      "to": 4,
+      "ports": [
+        {
+          "out": 0,
           "in": 1
         }
       ]
+    },
+    {
+      "id": 5,
+      "from": 4,
+      "to": 5,
+      "ports": [
+        {
+          "out": 0,
+          "in": 0
+        }
+      ]
     }
-  ]
+  ],
+  "compound": {
+    "nodes": [
+      0,
+      5
+    ],
+    "children": [
+      {
+        "group": 11,
+        "nodes": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  }
 }
 ```
 
