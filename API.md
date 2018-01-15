@@ -217,14 +217,18 @@ The config object is optional to specify the graph. If no config object is defin
     }
 }
 ```
-The config object can have fallowing atrributes:
+The config object can have fallowing optional atrributes:
+* `zoom` zoom configuration
+* `log` enables logging
 * `nodes`
-   * `width`
-   * `height`
-* `ports`
-   * `width`
-   * `height`
-* `map`
-   * `width`
-   * `height`
+   * `width` width of node
+   * `height` height of node
+* `port` enables ports, port-port edges (multiedges)
+   * `width` width of port
+   * `height` height of port
+* `map` enables minimap in the bottom-left corner
+   * `width` width of minimap
+   * `height` height of minimap
+
+
 # Graph
