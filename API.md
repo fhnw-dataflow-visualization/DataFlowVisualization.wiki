@@ -218,7 +218,7 @@ The config object is optional to specify the graph. If no config object is defin
 }
 ```
 The config object can have fallowing optional atrributes:
-* `zoom` zoom configuration
+* `zoom` enables zoom and sets configuration
 * `log` enables logging
 * `nodes`
    * `width` width of node
@@ -231,8 +231,17 @@ The config object can have fallowing optional atrributes:
    * `height` height of minimap
 
 ## Zoom
+Zoom contains 2 or 3 numbers. The first number is the minimum scaling factor, the last one the maximum scaling factor.
+If 3 are defined then the number in the middle is the lod-threshold. If the current scaling is greater equals than the threshold then the graph will be shown in a detailed view (ports and port-port edges visible, node-node edges hidden), otherwise in a rough view (ports and port-port edges hidden, node-node edges visible).
 
 ## Nodes
+if node is not defined a default node config will be used:
+```
+{
+    width: 125,
+    height: 40
+}
+```
 
 ## Example
 ```
