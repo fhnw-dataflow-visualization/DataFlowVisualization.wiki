@@ -219,12 +219,12 @@ The config object is optional to specify the graph. If no config object is defin
 ```
 The config object can have fallowing atrributes:
 * `nodes`
- * `width`
- * `height`
+   * `width`
+   * `height`
 * `ports`
- * `width`
- * `height`
+   * `width`
+   * `height`
 * `map`
- * `width`
- * `height`
+   * `width`
+   * `height`
 # Graph
