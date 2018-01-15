@@ -7,7 +7,7 @@ Welcome to the API documentation
 
 # Input
 As input is a *.json file used. 
-This file conrains two array: `nodes` and `edges`.
+This file conrains two array: `nodes` and `edges` and optional a compound structure `compound`.
 ## Tooltip
 Every object can have an attribute `attr` to show information in a tooltip as key-value pair.
 ### Link
@@ -29,10 +29,6 @@ Here are the optional attributes:
 Use ports as input or output of a node.
 Use id of a port as key in a set and an object as value.
 
-### Groups
-Groups are nodes with an attribute `children` containing all child-nodes as an array.
-Using groups means using a compound graph.
-
 ## Edges
 An edge is a node-node edge and must have fallowing attributes:
 * `id` identifier of this edge (must be unique inside edges)
@@ -40,11 +36,13 @@ An edge is a node-node edge and must have fallowing attributes:
 * `to` id of the end node
 
 ### Multi edges
-An edge can have an attribute `ports` this is used for port-port edges instead of node-node edges.
-There can be multiple port-port edges in single node-node edge.
+An edge can have an attribute `ports` this is used for multiple port-port edges inside of node-node edges. Every port can only be connected to one single port-port edge.
 A port-port edge must have fallowing attributes:
 * `out` output port id of the node specified in `edge.from`
 * `in` input port id of the node specified in `edge.to`
+
+##compound
+
 
 ## Example
 ```
