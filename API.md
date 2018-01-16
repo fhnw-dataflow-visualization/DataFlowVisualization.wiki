@@ -252,6 +252,14 @@ if node is not defined a default node config will be used:
 
 ## Drawing
 Overrides the drawing methods of the renderer.
+| function | return | description |
+|---|---|---|
+| drawNode(root, node) | void |  |
+| drawGroup(root, group) | void |  |
+| drawPorts(root, node) | void |  |
+| drawNodeEdge(root, edge) | void |  |
+| drawPortEdge(root, edge) | void |  |
+| drawMinimap(vis, mapSvg, x, y, s) | void |  |
 
 ## Example
 ```
