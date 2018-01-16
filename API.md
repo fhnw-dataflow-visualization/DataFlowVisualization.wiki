@@ -256,11 +256,11 @@ Overrides the drawing methods of the renderer.
 | function | return | description |
 |---|---|---|
 | drawNode(root, node) | void |  |
-| drawGroup(root, group) | void |  |
+| drawGroup(root, group) | <> |  |
 | drawPorts(root, node) | void |  |
 | drawNodeEdge(root, edge) | void |  |
 | drawPortEdge(root, edge) | void |  |
-| drawMinimap(vis, mapSvg, x, y, s) | void |  |
+| drawMinimap(vis, mapSvg, x, y, s) | <rect> |  |
 
 ## Example
 ```
