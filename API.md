@@ -264,6 +264,11 @@ if node is not defined a default node config will be used:
 ```
 
 # Graph
+## Constructor
+| function | return | description |
+|---|---|---|
+| Graph(data, conf) | Graph| creates a new Graph using graph input data and optional config object |
+
 ## Methods:
 | function | return | description |
 |---|---|---|
@@ -282,4 +287,4 @@ if node is not defined a default node config will be used:
 | validateEdge(edge) | boolean | Returns true if the edge is valid |
 | layout() | void | layout the graph, using dagre |
 | render() | void | renders the entire graph |
-| modify(mod) | void |  |
+| modify(mod) | void | Modifies the existing graph |
