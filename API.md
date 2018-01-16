@@ -252,6 +252,7 @@ if node is not defined a default node config will be used:
 
 ## Drawing
 Overrides the drawing methods of the renderer.
+
 | function | return | description |
 |---|---|---|
 | drawNode(root, node) | void |  |
