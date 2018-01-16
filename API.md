@@ -229,6 +229,13 @@ The config object can have fallowing optional atrributes:
 * `map` enables minimap in the bottom-left corner
    * `width` width of minimap
    * `height` height of minimap
+* `drawing` enables overwriting of rendering methods
+   * `drawNode` overwrites the drawNode method
+   * `drawGroup` overwrites the drawGroup method
+   * `drawPorts` overwrites the drawPorts method
+   * `drawNodeEdge` overwrites the drawNodeEdge method
+   * `drawPortEdge` overwrites the drawPortEdge method
+   * `drawMinimap` overwrites the drawMinimap method
 
 ## Zoom
 Zoom contains 2 or 3 numbers. The first number is the minimum scaling factor, the last one the maximum scaling factor.
@@ -242,6 +249,9 @@ if node is not defined a default node config will be used:
     height: 40
 }
 ```
+
+## Drawing
+Overrides the drawing methods of the renderer.
 
 ## Example
 ```
@@ -267,7 +277,7 @@ if node is not defined a default node config will be used:
 ## Constructor
 | function | return | description |
 |---|---|---|
-| Graph(data, conf) | Graph| creates a new Graph using graph input data and optional config object |
+| Graph(data, conf) | Graph| Creates a new Graph using graph input data and optional config object |
 
 ## Methods:
 | function | return | description |
@@ -285,6 +295,6 @@ if node is not defined a default node config will be used:
 | hasMinimap() | boolean | Returns true if a minimap is specified |
 | validateNode(node) | boolean | Returns true if the node is valid |
 | validateEdge(edge) | boolean | Returns true if the edge is valid |
-| layout() | void | layout the graph, using dagre |
-| render() | void | renders the entire graph |
+| layout() | void | Layouts the graph, using dagre. X and y will be added to each node and port and to each edge a list of points.
+| render() | void | Renders the entire graph |
 | modify(mod) | void | Modifies the existing graph |
