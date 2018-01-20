@@ -22,12 +22,11 @@ A node must have fallowing attributes:
 
 Here are the optional attributes:
 * `color` color of a node
-* `in` input port set of a node
-* `out` output port set of a node
+* `in` input port set of a node, each port must be an object
+* `out` output port set of a node, each port must be an object
 
 ### Ports
-Ports are inputs or outputs of nodes. Allows port-port edges inside a node-node edge
-Use id of a port as key in a set and an object as value inside a node object.
+Ports are inputs or outputs of nodes.
 
 ## Edges
 An edge is a node-node edge and must have fallowing attributes:
@@ -35,18 +34,21 @@ An edge is a node-node edge and must have fallowing attributes:
 * `from` id of the start node
 * `to` id of the end node
 
-### Multi edges
-An edge can have an attribute `ports` this is used for multiple port-port edges inside of node-node edges. Every port can only be connected to one single port-port edge.
-A port-port edge must have fallowing attributes:
+Optional attribute:
+* `ports` array of port-port edges
+
+### Port-port edges
+A port-port edge connects two ports of different nodes. There can be specified multiple port-port edges between the same nodes, but different ports.
+It must have fallowing attributes:
 * `out` output port id of the node specified in `edge.from`
 * `in` input port id of the node specified in `edge.to`
 
 ## Compound
 Used to group nodes. Each compound element contains 2 attributes
 * `group` node id of the group (except root element)
-* `nodes` array of all node-ids in the above defined group
+* `nodes` array of all node ids in the above defined group
 
-And an optional attribute `children` if the element contains some sub compound elements.
+And an optional attribute `children` if the compound element contains some sub compound elements.
 
 ## Example
 ```
