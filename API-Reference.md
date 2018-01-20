@@ -26,8 +26,8 @@ Here are the optional attributes:
 * `out` output port set of a node
 
 ### Ports
-Use ports as input or output of a node.
-Use id of a port as key in a set and an object as value.
+Ports are inputs or outputs of nodes. Allows port-port edges inside a node-node edge
+Use id of a port as key in a set and an object as value inside a node object.
 
 ## Edges
 An edge is a node-node edge and must have fallowing attributes:
@@ -42,11 +42,11 @@ A port-port edge must have fallowing attributes:
 * `in` input port id of the node specified in `edge.to`
 
 ## Compound
-Used to group nodes. Every element contains 2 attributes
+Used to group nodes. Each compound element contains 2 attributes
 * `group` node id of the group (except root element)
-* `nodes` array of all nodes in this group
+* `nodes` array of all node-ids in the above defined group
 
-And an optional attribute `children` if the element contains some sub-elements.
+And an optional attribute `children` if the element contains some sub compound elements.
 
 ## Example
 ```
