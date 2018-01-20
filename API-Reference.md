@@ -255,12 +255,12 @@ Overrides the drawing methods of the renderer.
 
 | function | return | description |
 |---|---|---|
-| drawNode(root, node) | void |  |
-| drawGroup(root, group) | element |  |
-| drawPorts(root, node) | void |  |
-| drawNodeEdge(root, edge) | void |  |
-| drawPortEdge(root, edge) | void |  |
-| drawMinimap(vis, mapSvg, x, y, s) | rect |  |
+| drawNode(root, node) | void | Custom node drawing algorithm. `root` is the DOM element root, `node` the current node object|
+| drawGroup(root, group) | element |  Custom group drawing algorithm. `root` is the DOM element root, `group` the current group object as node. Returns a DOM element to append group functions.
+| drawPorts(root, node) | void |  Custom ports drawing algorithm. `root` is the DOM element root, `node` the current node object containing the port objects |
+| drawNodeEdge(root, edge) | void |  Custom node-node edge drawing algorithm. `root` is the DOM element root, `edge` the current edge object |
+| drawPortEdge(root, edge) | void | Custom port-port edge drawing algorithm. `root` is the DOM element root, `edge` the current edge object containing the port-port edge objects |
+| drawMinimap(vis, mapSvg, transf) | rect | Custom minimap drawing algorithm. `vis` is an object containing all visible node-IDs `vis.nodes` and edge-IDs `vis.edges`, `mapSvg` is the minimap svg element, `transf` the transformation string to translate and scale the entire graph into the minimap svg. |
 
 ## Example
 ```
