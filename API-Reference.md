@@ -255,12 +255,12 @@ Overrides the drawing methods of the renderer.
 
 | function | return | description |
 |---|---|---|
-| drawNode(root, node) | void | Custom node drawing algorithm. `root` is the DOM element root, `node` the current node object|
-| drawGroup(root, group) | element |  Custom group drawing algorithm. `root` is the DOM element root, `group` the current group object as node. Returns a DOM element to append group functions.
-| drawPorts(root, node) | void |  Custom ports drawing algorithm. `root` is the DOM element root, `node` the current node object containing the port objects |
-| drawNodeEdge(root, edge) | void |  Custom node-node edge drawing algorithm. `root` is the DOM element root, `edge` the current edge object |
-| drawPortEdge(root, edge) | void | Custom port-port edge drawing algorithm. `root` is the DOM element root, `edge` the current edge object containing the port-port edge objects |
-| drawMinimap(vis, mapSvg, transf) | rect | Custom minimap drawing algorithm. `vis` is an object containing all visible node-IDs `vis.nodes` and edge-IDs `vis.edges`, `mapSvg` is the minimap svg element, `transf` the transformation string to translate and scale the entire graph into the minimap svg. |
+| `drawNode(root, node)` | `void` | Custom node drawing algorithm. `root` is the DOM element root, `node` the current node object. |
+| `drawGroup(root, group)` | `element` |  Custom group drawing algorithm. `root` is the DOM element root, `group` the current group object as node. Returns a svg element to append group functions. |
+| `drawPorts(root, node)` | `void` |  Custom ports drawing algorithm. `root` is the DOM element root, `node` the current node object containing the port objects. |
+| `drawNodeEdge(root, edge)` | `void` |  Custom node-node edge drawing algorithm. `root` is the DOM element root, `edge` the current edge object. |
+| `drawPortEdge(root, edge)` | `void` | Custom port-port edge drawing algorithm. `root` is the DOM element root, `edge` the current edge object containing the port-port edge objects. |
+| `drawMinimap(vis, mapSvg, transf)` | `rect` | Custom minimap drawing algorithm. `vis` is an object containing all visible node-IDs `vis.nodes` and edge-IDs `vis.edges`, `mapSvg` is the minimap svg element, `transf` the transformation string to translate and scale the entire graph into the minimap svg. Returns a svg rect to transform by user input. |
 
 ## Example
 ```
@@ -286,24 +286,24 @@ Overrides the drawing methods of the renderer.
 ## Constructor
 | function | return | description |
 |---|---|---|
-| Graph(data, conf) | Graph| Creates a new Graph using graph input data and optional config object |
+| `Graph(data, config)` | `Graph` | Creates a new Graph using graph input data and optional config object |
 
 ## Methods:
 | function | return | description |
 |---|---|---|
-| getNode(id) | node | Returns the node with defined id |
-| hasNode(id) | boolean | Returns true if the graph contains a node with defined id |
-| countNodes() | number | Returns the number of all stored nodes |$
-| getEdge(id) | edge | Returns the edge with defined id |
-| hasEdge(id) | boolean | Returns true if the graph contains an edge with defined id |
-| countEdge() | number | Returns the number of all stored edges |
-| isPortGraph() | boolean | Returns true if ports are specified |
-| isCompound() | boolean | Returns true if the graph contains grouped nodes |
-| getDepth() | number | Returns the maximum depth level |
-| countGroups() | number | Returns the number of all groups |
-| hasMinimap() | boolean | Returns true if a minimap is specified |
-| validateNode(node) | boolean | Returns true if the node is valid |
-| validateEdge(edge) | boolean | Returns true if the edge is valid |
-| layout() | void | Layouts the graph, using dagre. X and y will be added to each node and port and to each edge a list of points.
-| render() | void | Renders the entire graph |
-| modify(mod) | void | Modifies the existing graph |
+| `getNode(id)` | `node` | Returns the node with defined id. |
+| `hasNode(id)` | `boolean` | Returns `true` if the graph contains a node with defined id. |
+| `countNodes()` | `number` | Returns the number of all stored nodes. |
+| `getEdge(id)` | `edge` | Returns the edge with defined id. |
+| `hasEdge(id)` | `boolean` | Returns `true` if the graph contains an edge with defined id. |
+| `countEdge()` | `number` | Returns the number of all stored edges. |
+| `isPortGraph()` | `boolean` | Returns `true` if ports are specified. |
+| `isCompound()` | `boolean` | Returns `true` if the graph contains grouped nodes. |
+| `getDepth()` | `number` | Returns the maximum depth level. |
+| `countGroups()` | `number` | Returns the number of all groups. |
+| `hasMinimap()` | `boolean` | Returns `true` if a minimap is specified. |
+| `validateNode(node)` | `boolean` | Returns `true` if the node is valid. |
+| `validateEdge(edge)` | `boolean` | Returns `true` if the edge is valid. |
+| `layout()` | `void` | Layouts the graph, using dagre. X and y will be added to each node and port and to each edge a list of points. |
+| `render()` | `void` | Renders the entire graph. |
+| `modify(mod)` | `void` | Modifies the existing graph. |
