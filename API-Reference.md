@@ -2,6 +2,14 @@ Welcome to the API documentation
 
 # Content
 * [Input](#input)
+   * [Tooltip](#tooltip)
+      * [Link](#link)
+   * [Nodes](#nodes)
+      * [Ports](#ports)
+   * [Edges](#edges)
+      * [Port-port edges](#port-port edges)
+   * [Compound](#compound)
+   * [Example](#example)
 * [Config](#config)
 * [Graph](#graph)
 
