@@ -17,6 +17,8 @@ Welcome to the API documentation
    * [Drawing](#drawing)
    * [Example](#example-1)
 * [Graph](#graph)
+   * [Constructor](#constructor)
+   * [Methods](#methods)
 
 # Input
 As input is a *.json file used. 
