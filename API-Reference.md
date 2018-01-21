@@ -1,9 +1,9 @@
 Welcome to the API documentation
 
 # Content
-* [Input](#Input)
-* Config
-* Graph
+* [Input](#input)
+* [Config](#config)
+* [Graph](#graph)
 
 # Input
 As input is a *.json file used. 
