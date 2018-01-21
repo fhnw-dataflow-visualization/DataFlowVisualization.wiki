@@ -7,7 +7,7 @@ Welcome to the API documentation
    * [Nodes](#nodes)
       * [Ports](#ports)
    * [Edges](#edges)
-      * [Port-port edges](#port-port edges)
+      * [Port-port edges](#port-port-edges)
    * [Compound](#compound)
    * [Example](#example)
 * [Config](#config)
