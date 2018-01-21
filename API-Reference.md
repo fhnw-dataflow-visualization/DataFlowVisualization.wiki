@@ -13,8 +13,9 @@ Welcome to the API documentation
 * [Config](#config)
    * [Zoom](#zoom)
    * [Level of detail](#level-of-detail)
+   * [Nodes](#nodes-1)
    * [Drawing](#drawing)
-   * [Example](#example1)
+   * [Example](#example-1)
 * [Graph](#graph)
 
 # Input
