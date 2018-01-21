@@ -25,8 +25,8 @@ Here are the optional attributes:
 * `in` input port set of a node, each port must be an object
 * `out` output port set of a node, each port must be an object
 
-### Ports
-Ports are inputs or outputs of nodes.
+### Port-
+Ports are inputs or outputs of nodes. If ports are specified, then the graph is known as a port-graph.
 
 ## Edges
 An edge is a node-node edge and must have fallowing attributes:
@@ -44,7 +44,7 @@ It must have fallowing attributes:
 * `in` input port id of the node specified in `edge.to`
 
 ## Compound
-Used to group nodes. Each compound element contains 2 attributes
+Used to group nodes. If a compound structure is specified, then the graph is known as a compound-graph. Each compound element contains 2 attributes
 * `group` node id of the group (except root element)
 * `nodes` array of all node ids in the above defined group
 
@@ -222,6 +222,7 @@ The config object is optional to specify the graph. If no config object is defin
 The config object can have fallowing optional atrributes:
 * `zoom` enables zoom and sets configuration
 * `log` enables logging
+* `lod` start level of detail
 * `nodes`
    * `width` width of node
    * `height` height of node
@@ -242,6 +243,11 @@ The config object can have fallowing optional atrributes:
 ## Zoom
 Zoom contains 2 or 3 numbers. The first number is the minimum scaling factor, the last one the maximum scaling factor.
 If 3 are defined then the number in the middle is the lod-threshold. If the current scaling is greater equals than the threshold then the graph will be shown in a detailed view (ports and port-port edges visible, node-node edges hidden), otherwise in a rough view (ports and port-port edges hidden, node-node edges visible).
+
+## Level of detail
+Used for different views in a port-graph. The lod has 2 states:
+* `0` Only nodes and node-node edges will be shown
+* `1` Nodes, ports and port-port edges will be shown
 
 ## Nodes
 if node is not defined a default node config will be used:
