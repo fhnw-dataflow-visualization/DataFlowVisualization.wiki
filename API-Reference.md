@@ -1,7 +1,7 @@
 Welcome to the API documentation
 
 # Content
-* Input
+* [Input](#Input)
 * Config
 * Graph
 
@@ -25,7 +25,7 @@ Here are the optional attributes:
 * `in` input port set of a node, each port must be an object
 * `out` output port set of a node, each port must be an object
 
-### Port-
+### Ports
 Ports are inputs or outputs of nodes. If ports are specified, then the graph is known as a port-graph.
 
 ## Edges
