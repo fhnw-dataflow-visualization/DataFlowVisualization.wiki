@@ -11,6 +11,10 @@ Welcome to the API documentation
    * [Compound](#compound)
    * [Example](#example)
 * [Config](#config)
+   * [Zoom](#zoom)
+   * [Level of detail](#level-of-detail)
+   * [Drawing](#drawing)
+   * [Example](#example1)
 * [Graph](#graph)
 
 # Input
@@ -52,7 +56,7 @@ It must have fallowing attributes:
 * `in` input port id of the node specified in `edge.to`
 
 ## Compound
-Used to group nodes. If a compound structure is specified, then the graph is known as a compound-graph. Each compound element contains 2 attributes
+Used to group nodes. If a compound structure is specified, then the graph is known as a compound-graph. Each compound element contains 2 attributes:
 * `group` node id of the group (except root element)
 * `nodes` array of all node ids in the above defined group
 
